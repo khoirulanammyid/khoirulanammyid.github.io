@@ -73,3 +73,4 @@ exec "$@"
 ## Takeaways
 
 Standardizing our enterprise stack on this base image eliminated configuration discrepancies between local Docker development and production Kubernetes nodes. Build caches hit 99% accuracy, and rolling updates finish in seconds rather than minutes.
+
